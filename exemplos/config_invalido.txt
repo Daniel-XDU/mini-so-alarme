@@ -1,0 +1,8 @@
+# exemplo com erros propositais, para testar o tratamento de parametros invalidos
+intervalo_monitoramento_ms=abc
+tempo_sirene_ms=5000
+tempo_bloqueio_ms=0
+max_tentativas=3
+senha=12AB
+modo_turbo=sim
+linha_sem_igual

@@ -1,0 +1,15 @@
+# Configuracao do sistema de alarme residencial
+# Intervalo entre leituras dos sensores (ms, entre 100 e 60000)
+intervalo_monitoramento_ms=1000
+
+# Tempo que a sirene fica ligada apos um disparo (ms)
+tempo_sirene_ms=5000
+
+# Tempo de bloqueio dos comandos apos tentativas de PIN incorretas (ms)
+tempo_bloqueio_ms=30000
+
+# Numero de PINs incorretos seguidos ate o bloqueio
+max_tentativas=3
+
+# PIN de 4 digitos exigido para armar e desarmar
+senha=1234

@@ -1,0 +1,7 @@
+#binarios gerados na compilacao
+*.exe
+*.o
+alarme
+
+#o log.txt do seu computador nao precisa ir para o GitHub (o exemplo fica em exemplos/)
+log.txt

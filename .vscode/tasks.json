@@ -1,0 +1,39 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "compilar alarme (Windows)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-Wall",
+                "-Wextra",
+                "-O2",
+                "-o",
+                "alarme.exe",
+                "src/plataforma.c",
+                "src/fila.c",
+                "src/configuracao.c",
+                "src/registro.c",
+                "src/tarefas.c",
+                "src/interface.c",
+                "src/main.c"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "executar alarme",
+            "type": "shell",
+            "command": ".\\alarme.exe",
+            "args": [],
+            "dependsOn": "compilar alarme (Windows)",
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,189 @@
+[11/12/2026 10:58:32] [SISTEMA] configuracao carregada de config.txt
+[11/12/2026 10:58:32] [SISTEMA] sistema iniciado
+
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: 
+========== ESTADO DO SISTEMA ==========
+ALARME DESARMADO
+Sirene: DESLIGADA
+Sensores:
+  1 - Porta da frente      fechada
+  2 - Janela da sala       fechada
+  3 - Porta dos fundos     fechada
+  4 - Sensor de movimento  fechada
+=======================================
+
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: PIN (4 digitos): 
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:35] [NEGADO] ARMAR negado: PIN incorreto (tentativa 1 de 3)
+Numero do sensor (1 a 4): Simulacao aplicada em Porta da frente.
+
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:37] [INFO] Porta da frente aberta (alarme DESARMADO)
+PIN (4 digitos): 
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:39] [NEGADO] ARMAR negado: Porta da frente esta aberta
+Numero do sensor (1 a 4): Simulacao aplicada em Porta da frente.
+
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:41] [INFO] Porta da frente fechada
+PIN (4 digitos): 
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:43] [INFO] ALARME ARMADO
+Numero do sensor (1 a 4): Simulacao aplicada em Porta dos fundos.
+
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:45] [ALERTA] DISPARO: Porta dos fundos aberta com alarme ARMADO
+[11/12/2026 10:58:45] [ALERTA] sirene LIGADA
+
+========== ESTADO DO SISTEMA ==========
+ALARME DISPARADO
+Sirene: LIGADA
+Sensores:
+  1 - Porta da frente      fechada
+  2 - Janela da sala       fechada
+  3 - Porta dos fundos     ABERTA
+  4 - Sensor de movimento  fechada
+=======================================
+
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:50] [INFO] sirene DESLIGADA pelo tempo limite
+Opcao invalida: digite um numero de 0 a 7.
+
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:53] [NEGADO] comando invalido recebido no menu
+PIN (4 digitos): 
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:55] [INFO] ALARME DESARMADO
+Numero do sensor (1 a 4): Simulacao aplicada em Janela da sala.
+
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:57] [ERRO] falha simulada no sensor: Janela da sala
+PIN (4 digitos): 
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:58:59] [NEGADO] DESARMAR negado: PIN incorreto (tentativa 1 de 3)
+PIN (4 digitos): 
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:59:01] [NEGADO] DESARMAR negado: PIN incorreto (tentativa 2 de 3)
+PIN (4 digitos): 
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:59:03] [NEGADO] DESARMAR negado: PIN incorreto (tentativa 3 de 3)
+[11/12/2026 10:59:03] [ALERTA] limite de tentativas atingido: comandos bloqueados por 30 s
+PIN (4 digitos): 
+1 - Ver estado
+2 - Armar alarme
+3 - Desarmar alarme
+4 - Simular abertura de sensor
+5 - Simular fechamento de sensor
+6 - Simular falha de sensor
+7 - Forcar leitura dos sensores
+0 - Encerrar
+Opcao: [11/12/2026 10:59:05] [NEGADO] comando negado: bloqueio ativo por mais 27 s
+[11/12/2026 10:59:06] [SISTEMA] sistema encerrado com seguranca
+Sistema encerrado.
